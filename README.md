@@ -6,7 +6,7 @@ A simple **React counter app** with a fun twist:
 - **URL-synced value** so you can bookmark or share the counter state  
 - **Digit spacing** to keep multi-digit numbers aligned  
 
-This is **Project #1** in my [100 React Projects Series](https://github.com/sindhuriguntur-1996/100-react-projects).
+This is **Project #1** in my [100 React Projects Series].
 
 ---
 
